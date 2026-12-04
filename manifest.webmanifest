@@ -1,0 +1,22 @@
+{
+  "name": "Thảo Nguyên Hotel · Sổ lưu trú",
+  "short_name": "Thảo Nguyên",
+  "description": "Theo dõi khách lưu trú, sơ đồ phòng, thu tiền, giao ca, xuất sổ Excel/PDF.",
+  "lang": "vi",
+  "start_url": "./index.html#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#faf3ee",
+  "theme_color": "#7a341b",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Nhận phòng", "url": "./index.html#/rooms", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Khách đang ở", "url": "./index.html#/stays?f=staying", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
